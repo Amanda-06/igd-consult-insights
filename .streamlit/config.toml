@@ -1,0 +1,18 @@
+# Tema: kertas putih kebiruan, tinta navy, teal sebagai warna utama (cerah, bernuansa rumah sakit).
+# primaryColor sengaja teal gelap agar teks putih di atas kontrol berwarna tetap terbaca (5,42:1).
+[theme]
+base = "light"
+primaryColor = "#077582"
+backgroundColor = "#F4FAFB"
+secondaryBackgroundColor = "#E1F0F2"
+textColor = "#10303C"
+font = "sans serif"
+
+[client]
+toolbarMode = "auto"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

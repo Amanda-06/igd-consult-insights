@@ -1,0 +1,18 @@
+# Data processing
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11          # korelasi Spearman
+openpyxl>=3.1        # baca file Excel dari RS
+python-dotenv>=1.0   # baca IGD_SALT dari .env
+
+# Visualisasi
+plotly>=5.22
+nbformat>=5.10       # agar Plotly tampil di notebook
+kaleido>=0.2.1       # ekspor grafik jadi PNG (poster / screenshot)
+
+# Dashboard
+streamlit>=1.36
+
+# Notebook (VS Code)
+ipykernel>=6.29
+jupyter>=1.0

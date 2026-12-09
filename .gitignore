@@ -1,0 +1,28 @@
+# === DATA PASIEN: JANGAN PERNAH DI-PUSH ===
+data/raw/*
+data/interim/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+
+# Rahasia (salt anonimisasi)
+.env
+
+# Berkas konsultasi & submission (berisi identitas / tanda tangan)
+reports/konsultasi/*
+!reports/konsultasi/.gitkeep
+submission/*
+!submission/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+~$*

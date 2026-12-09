@@ -1,0 +1,87 @@
+kunjungan_id,pasien_id,masuk,keluar,layanan,sex,umur,kelompok_usia,dokter_reg,konsultan,spesialisasi,peran_konsultan,nilai_tindakan,flag_keluar_kosong,flag_los_negatif,flag_sep_kosong,flag_konsultan_kosong,flag_konsultan_sama_reg,flag_tindakan_beda_hari,flag_duplikat_konsultasi,tanggal_tindakan_valid
+Kf5f5919f83,P239b8a2cc1,2026-07-01 12:17:33,2026-07-01 23:06:17,IGD,L,42,40-59,Dokter 04,Dokter 33,Bedah Toraks & Kardiovaskular,Spesialis,50000,False,False,False,False,False,False,False,2026-07-01
+Kf5f5919f83,P239b8a2cc1,2026-07-01 12:17:33,2026-07-01 23:06:17,IGD,L,42,40-59,Dokter 04,Dokter 09,Penyakit Dalam,Spesialis,50000,False,False,False,False,False,False,False,2026-07-01
+Kf5f5919f83,P239b8a2cc1,2026-07-01 12:17:33,2026-07-01 23:06:17,IGD,L,42,40-59,Dokter 04,Dokter 28,Anestesi,Spesialis,50000,False,False,False,False,False,False,False,2026-07-01
+K5fc5e295fe,Pa6765f466d,2026-07-04 08:26:36,2026-07-04 17:56:41,IGD,P,37,18-39,Dokter 04,Dokter 22,Bedah Umum,Spesialis,50000,False,False,False,False,False,False,False,2026-07-04
+K5fc5e295fe,Pa6765f466d,2026-07-04 08:26:36,2026-07-04 17:56:41,IGD,P,37,18-39,Dokter 04,Dokter 07,Penyakit Dalam,Spesialis,50000,False,False,False,False,False,False,False,2026-07-04
+K0a0ce6c36d,P91b55841de,2026-07-04 14:48:14,2026-07-05 09:45:59,IGD,P,62,60+,Dokter 11,Dokter 07,Penyakit Dalam,Spesialis,50000,False,False,False,False,False,False,False,2026-07-04
+K78d65ca40a,Pbc77f9c214,2026-07-04 20:05:46,2026-07-05 17:28:04,IGD,L,67,60+,Dokter 01,Dokter 27,Urologi,Spesialis,50000,False,False,False,False,False,True,False,2026-07-05
+K78d65ca40a,Pbc77f9c214,2026-07-04 20:05:46,2026-07-05 17:28:04,IGD,L,67,60+,Dokter 01,Dokter 01,Dokter Umum/IGD (tanpa gelar Sp.),Dokter Umum/IGD,50000,False,False,False,False,True,True,False,2026-07-05
+K72176f2e81,P7a2e9badc8,2026-07-06 11:36:51,2026-07-07 16:56:39,IGD,L,15,0-17,Dokter 04,Dokter 36,Ortopedi,Spesialis,50000,False,False,False,False,False,False,False,2026-07-06
+K6e7ff8314a,Pd9dae5aa7f,2026-07-06 12:31:33,2026-07-06 23:01:51,IGD,L,60,60+,Dokter 01,Dokter 08,Jantung & Pembuluh Darah,Spesialis,50000,False,False,False,False,False,False,False,2026-07-06
+K6e7ff8314a,Pd9dae5aa7f,2026-07-06 12:31:33,2026-07-06 23:01:51,IGD,L,60,60+,Dokter 01,Dokter 01,Dokter Umum/IGD (tanpa gelar Sp.),Dokter Umum/IGD,50000,False,False,False,False,True,False,False,2026-07-06
+K6e7ff8314a,Pd9dae5aa7f,2026-07-06 12:31:33,2026-07-06 23:01:51,IGD,L,60,60+,Dokter 01,Dokter 16,Penyakit Dalam,Spesialis,50000,False,False,False,False,False,False,False,2026-07-06
+K6e7ff8314a,Pd9dae5aa7f,2026-07-06 12:31:33,2026-07-06 23:01:51,IGD,L,60,60+,Dokter 01,Dokter 01,Dokter Umum/IGD (tanpa gelar Sp.),Dokter Umum/IGD,50000,False,False,False,False,True,False,True,2026-07-06
+K8da5257cf1,Pdded22fccf,2026-07-06 17:40:46,2026-07-07 09:02:51,IGD,P,41,40-59,Dokter 11,Dokter 08,Jantung & Pembuluh Darah,Spesialis,50000,False,False,False,False,False,True,False,2026-07-07
+K8da5257cf1,Pdded22fccf,2026-07-06 17:40:46,2026-07-07 09:02:51,IGD,P,41,40-59,Dokter 11,Dokter 16,Penyakit Dalam,Spesialis,50000,False,False,False,False,False,True,False,2026-07-07
+Ka651cf5eb6,P0303f8f096,2026-07-07 19:36:02,2026-07-08 13:39:43,IGD,L,38,18-39,Dokter 04,Dokter 12,Jantung & Pembuluh Darah,Spesialis,50000,False,False,False,False,False,False,False,2026-07-07
+K292b849273,P63fa97415c,2026-07-08 18:44:07,2026-07-08 22:43:56,IGD,P,53,40-59,Dokter 02,Dokter 09,Penyakit Dalam,Spesialis,50000,False,False,False,False,False,False,False,2026-07-08
+K292b849273,P63fa97415c,2026-07-08 18:44:07,2026-07-08 22:43:56,IGD,P,53,40-59,Dokter 02,Dokter 08,Jantung & Pembuluh Darah,Spesialis,50000,False,False,False,False,False,False,False,2026-07-08
+K318e0591aa,P0805c6c2c2,2026-07-09 17:58:32,2026-07-10 12:12:35,IGD,L,21,18-39,Dokter 02,Dokter 16,Penyakit Dalam,Spesialis,50000,False,False,False,False,False,True,False,2026-07-10
+K318e0591aa,P0805c6c2c2,2026-07-09 17:58:32,2026-07-10 12:12:35,IGD,L,21,18-39,Dokter 02,Dokter 30,Paru,Spesialis,50000,False,False,False,False,False,True,False,2026-07-10
+K318e0591aa,P0805c6c2c2,2026-07-09 17:58:32,2026-07-10 12:12:35,IGD,L,21,18-39,Dokter 02,Dokter 22,Bedah Umum,Spesialis,50000,False,False,False,False,False,True,False,2026-07-10
+K318e0591aa,P0805c6c2c2,2026-07-09 17:58:32,2026-07-10 12:12:35,IGD,L,21,18-39,Dokter 02,Dokter 78,Kulit & Kelamin,Spesialis,50000,False,False,False,False,False,True,False,2026-07-10
+K81dcd60651,Pc01a3e2c07,2026-07-09 18:10:28,2026-07-10 16:42:56,IGD,L,54,40-59,Dokter 02,Dokter 20,Saraf,Spesialis,50000,False,False,False,False,False,False,False,2026-07-09
+Kaecad359ab,P541264611d,2026-07-10 12:53:02,2026-07-12 01:21:59,IGD,L,33,18-39,Dokter 10,Dokter 27,Urologi,Spesialis,50000,False,False,False,False,False,False,False,2026-07-10
+Kaecad359ab,P541264611d,2026-07-10 12:53:02,2026-07-12 01:21:59,IGD,L,33,18-39,Dokter 10,Dokter 21,Paru,Spesialis,50000,False,False,False,False,False,False,False,2026-07-10
+Kaecad359ab,P541264611d,2026-07-10 12:53:02,2026-07-12 01:21:59,IGD,L,33,18-39,Dokter 10,Dokter 15,Penyakit Dalam,Spesialis,50000,False,False,False,False,False,False,False,2026-07-10
+K0c77ff586f,Pba06e8eadf,2026-07-10 18:34:28,2026-07-11 11:41:00,IGD,P,41,40-59,Dokter 23,Dokter 42,Penyakit Dalam,Spesialis,50000,False,False,False,False,False,True,False,2026-07-11
+K0c77ff586f,Pba06e8eadf,2026-07-10 18:34:28,2026-07-11 11:41:00,IGD,P,41,40-59,Dokter 23,Dokter 65,Dokter Umum/IGD (tanpa gelar Sp.),Dokter Umum/IGD,50000,False,False,False,False,False,True,False,2026-07-11
+K61a7ed585e,P5fa233ce99,2026-07-12 13:54:48,2026-07-13 16:07:54,IGD,L,32,18-39,Dokter 04,Dokter 33,Bedah Toraks & Kardiovaskular,Spesialis,50000,False,False,False,False,False,True,False,2026-07-13
+K1204e6cdfc,P68c93a3a4e,2026-07-14 08:23:11,2026-07-15 15:50:22,IGD,P,50,40-59,Dokter 17,Dokter 13,Penyakit Dalam,Spesialis,50000,False,False,False,False,False,False,False,2026-07-14
+Ke235741690,P113c4e9756,2026-07-14 12:30:29,2026-07-16 15:30:20,IGD,P,24,18-39,Dokter 04,Dokter 12,Jantung & Pembuluh Darah,Spesialis,50000,False,False,True,False,False,False,False,2026-07-14
+Ke235741690,P113c4e9756,2026-07-14 12:30:29,2026-07-16 15:30:20,IGD,P,24,18-39,Dokter 04,Dokter 13,Penyakit Dalam,Spesialis,50000,False,False,True,False,False,False,False,2026-07-14
+Ke235741690,P113c4e9756,2026-07-14 12:30:29,2026-07-16 15:30:20,IGD,P,24,18-39,Dokter 04,Dokter 14,Jantung & Pembuluh Darah,Spesialis,50000,False,False,True,False,False,False,False,2026-07-14
+Ka78b4fb652,Pb45db6b054,2026-07-14 17:10:15,2026-07-15 19:36:08,IGD,L,56,40-59,Dokter 01,Tidak tercatat,Tidak tercatat,Tidak tercatat,50000,False,False,False,True,False,True,False,2026-07-15
+Ka78b4fb652,Pb45db6b054,2026-07-14 17:10:15,2026-07-15 19:36:08,IGD,L,56,40-59,Dokter 01,Dokter 12,Jantung & Pembuluh Darah,Spesialis,50000,False,False,False,False,False,True,False,2026-07-15
+Ka78b4fb652,Pb45db6b054,2026-07-14 17:10:15,2026-07-15 19:36:08,IGD,L,56,40-59,Dokter 01,Dokter 01,Dokter Umum/IGD (tanpa gelar Sp.),Dokter Umum/IGD,50000,False,False,False,False,True,True,False,2026-07-15
+Ka78b4fb652,Pb45db6b054,2026-07-14 17:10:15,2026-07-15 19:36:08,IGD,L,56,40-59,Dokter 01,Dokter 01,Dokter Umum/IGD (tanpa gelar Sp.),Dokter Umum/IGD,50000,False,False,False,False,True,True,True,2026-07-15
+Ka78b4fb652,Pb45db6b054,2026-07-14 17:10:15,2026-07-15 19:36:08,IGD,L,56,40-59,Dokter 01,Dokter 13,Penyakit Dalam,Spesialis,50000,False,False,False,False,False,True,False,2026-07-15
+Kc9a019a3f8,P7ad0020218,2026-07-14 19:36:47,2026-07-15 17:42:24,IGD,L,66,60+,Dokter 01,Dokter 12,Jantung & Pembuluh Darah,Spesialis,50000,False,False,False,False,False,True,False,2026-07-15
+Kc9a019a3f8,P7ad0020218,2026-07-14 19:36:47,2026-07-15 17:42:24,IGD,L,66,60+,Dokter 01,Dokter 01,Dokter Umum/IGD (tanpa gelar Sp.),Dokter Umum/IGD,50000,False,False,False,False,True,True,False,2026-07-15
+K8c4b7a13c5,P2ef93f4942,2026-07-15 16:06:50,2026-07-16 16:56:25,IGD,P,70,60+,Dokter 06,Dokter 21,Paru,Spesialis,50000,False,False,False,False,False,True,False,2026-07-16
+K8c4b7a13c5,P2ef93f4942,2026-07-15 16:06:50,2026-07-16 16:56:25,IGD,P,70,60+,Dokter 06,Dokter 14,Jantung & Pembuluh Darah,Spesialis,50000,False,False,False,False,False,True,False,2026-07-16
+K8c4b7a13c5,P2ef93f4942,2026-07-15 16:06:50,2026-07-16 16:56:25,IGD,P,70,60+,Dokter 06,Dokter 05,Dokter Umum/IGD (tanpa gelar Sp.),Dokter Umum/IGD,50000,False,False,False,False,False,True,False,2026-07-16
+Kec018d8121,Pbfb10586d3,2026-07-15 16:41:22,2026-07-17 10:45:51,IGD,L,33,18-39,Dokter 03,Dokter 21,Paru,Spesialis,50000,False,False,False,False,False,True,False,2026-07-16
+K63743ade12,Pa512767090,2026-07-16 14:15:17,2026-07-17 18:14:22,IGD,P,57,40-59,Dokter 24,Dokter 27,Urologi,Spesialis,50000,False,False,False,False,False,False,False,2026-07-16
+K04443046dc,Pc768aa7ac2,2026-07-17 07:28:29,2026-07-18 01:20:36,IGD,L,49,40-59,Dokter 06,Dokter 15,Penyakit Dalam,Spesialis,50000,False,False,False,False,False,False,False,2026-07-17
+Kfeeac0f879,P94e8c0ce01,2026-07-19 15:42:46,2026-07-19 19:38:51,IGD,L,61,60+,Dokter 06,Dokter 43,Bedah Umum,Spesialis,50000,False,False,False,False,False,False,False,2026-07-19
+Kf407385db4,P11e7f2d35e,2026-07-19 13:09:13,2026-07-19 23:13:58,IGD,L,32,18-39,Dokter 18,Dokter 08,Jantung & Pembuluh Darah,Spesialis,50000,False,False,False,False,False,False,False,2026-07-19
+K904d03bf6f,Pae3b57ee12,2026-07-19 15:17:11,2026-07-20 02:28:33,IGD,L,65,60+,Dokter 23,Dokter 46,Paru,Spesialis,50000,False,False,False,False,False,False,False,2026-07-19
+K904d03bf6f,Pae3b57ee12,2026-07-19 15:17:11,2026-07-20 02:28:33,IGD,L,65,60+,Dokter 23,Dokter 29,Saraf,Spesialis,50000,False,False,False,False,False,False,False,2026-07-19
+K904d03bf6f,Pae3b57ee12,2026-07-19 15:17:11,2026-07-20 02:28:33,IGD,L,65,60+,Dokter 23,Dokter 08,Jantung & Pembuluh Darah,Spesialis,50000,False,False,False,False,False,False,False,2026-07-19
+K4deff7f994,P0438d542a5,2026-07-20 13:38:53,2026-07-21 11:34:11,IGD,P,20,18-39,Dokter 06,Dokter 16,Penyakit Dalam,Spesialis,50000,False,False,False,False,False,False,False,2026-07-20
+K4deff7f994,P0438d542a5,2026-07-20 13:38:53,2026-07-21 11:34:11,IGD,P,20,18-39,Dokter 06,Dokter 05,Dokter Umum/IGD (tanpa gelar Sp.),Dokter Umum/IGD,50000,False,False,False,False,False,False,False,2026-07-20
+Ka6dcc570eb,Pffc21e522e,2026-07-21 11:14:42,2026-07-22 06:53:35,IGD,L,1,0-17,Dokter 04,Dokter 52,Anak,Spesialis,50000,False,False,False,False,False,False,False,2026-07-21
+K7f3cacb754,P3c2eb64eab,2026-07-21 14:11:58,2026-07-22 08:18:18,IGD,L,48,40-59,Dokter 02,Dokter 19,Bedah Saraf,Spesialis,50000,False,False,False,False,False,False,False,2026-07-21
+K7f3cacb754,P3c2eb64eab,2026-07-21 14:11:58,2026-07-22 08:18:18,IGD,L,48,40-59,Dokter 02,Dokter 32,Saraf,Spesialis,50000,False,False,False,False,False,False,False,2026-07-21
+K0a27d00deb,P41435b4adf,2026-07-21 18:35:14,2026-07-23 09:37:23,IGD,L,57,40-59,Dokter 04,Dokter 43,Bedah Umum,Spesialis,50000,False,False,False,False,False,True,False,2026-07-22
+K9b85ebaab6,P78cf17acaf,2026-07-22 12:31:56,2026-07-22 23:14:00,IGD,L,61,60+,Dokter 06,Dokter 15,Penyakit Dalam,Spesialis,50000,False,False,False,False,False,False,False,2026-07-22
+K9b85ebaab6,P78cf17acaf,2026-07-22 12:31:56,2026-07-22 23:14:00,IGD,L,61,60+,Dokter 06,Dokter 33,Bedah Toraks & Kardiovaskular,Spesialis,50000,False,False,False,False,False,False,False,2026-07-22
+K95fef2470f,P2df5b4aed9,2026-07-22 15:48:40,2026-07-23 19:28:34,IGD,P,75,60+,Dokter 03,Dokter 15,Penyakit Dalam,Spesialis,50000,False,False,False,False,False,True,False,2026-07-23
+K95fef2470f,P2df5b4aed9,2026-07-22 15:48:40,2026-07-23 19:28:34,IGD,P,75,60+,Dokter 03,Dokter 26,Paru,Spesialis,50000,False,False,False,False,False,True,False,2026-07-23
+K95fef2470f,P2df5b4aed9,2026-07-22 15:48:40,2026-07-23 19:28:34,IGD,P,75,60+,Dokter 03,Dokter 44,Bedah Umum,Spesialis,50000,False,False,False,False,False,True,False,2026-07-23
+K95fef2470f,P2df5b4aed9,2026-07-22 15:48:40,2026-07-23 19:28:34,IGD,P,75,60+,Dokter 03,Dokter 20,Saraf,Spesialis,50000,False,False,False,False,False,True,False,2026-07-23
+K95fef2470f,P2df5b4aed9,2026-07-22 15:48:40,2026-07-23 19:28:34,IGD,P,75,60+,Dokter 03,Dokter 38,Anestesi,Spesialis,50000,False,False,False,False,False,True,False,2026-07-23
+Kc741a31e61,Pd2e99ea857,2026-07-24 00:13:06,2026-07-25 20:46:57,IGD,P,4,0-17,Dokter 01,Dokter 40,Anak,Spesialis,50000,False,False,False,False,False,False,False,2026-07-24
+Kc741a31e61,Pd2e99ea857,2026-07-24 00:13:06,2026-07-25 20:46:57,IGD,P,4,0-17,Dokter 01,Dokter 01,Dokter Umum/IGD (tanpa gelar Sp.),Dokter Umum/IGD,50000,False,False,False,False,True,False,False,2026-07-24
+K97c3c999b6,P224556b273,2026-07-27 11:18:28,2026-07-27 22:35:52,IGD,P,58,40-59,Dokter 01,Dokter 16,Penyakit Dalam,Spesialis,50000,False,False,False,False,False,False,False,2026-07-27
+K97c3c999b6,P224556b273,2026-07-27 11:18:28,2026-07-27 22:35:52,IGD,P,58,40-59,Dokter 01,Dokter 01,Dokter Umum/IGD (tanpa gelar Sp.),Dokter Umum/IGD,50000,False,False,False,False,True,False,False,2026-07-27
+K97c3c999b6,P224556b273,2026-07-27 11:18:28,2026-07-27 22:35:52,IGD,P,58,40-59,Dokter 01,Dokter 01,Dokter Umum/IGD (tanpa gelar Sp.),Dokter Umum/IGD,50000,False,False,False,False,True,False,True,2026-07-27
+K97c3c999b6,P224556b273,2026-07-27 11:18:28,2026-07-27 22:35:52,IGD,P,58,40-59,Dokter 01,Dokter 33,Bedah Toraks & Kardiovaskular,Spesialis,50000,False,False,False,False,False,False,False,2026-07-27
+K95786bdab1,Pdc550de35e,2026-07-27 19:28:04,2026-07-28 15:59:37,IGD,P,30,18-39,Dokter 03,Dokter 74,Kedokteran Jiwa,Spesialis,50000,False,False,False,False,False,True,False,2026-07-28
+K95786bdab1,Pdc550de35e,2026-07-27 19:28:04,2026-07-28 15:59:37,IGD,P,30,18-39,Dokter 03,Dokter 16,Penyakit Dalam,Spesialis,50000,False,False,False,False,False,True,False,2026-07-28
+Kb9399d2c67,P0400423430,2026-07-29 11:37:36,2026-07-29 23:34:10,IGD,P,52,40-59,Dokter 59,Dokter 09,Penyakit Dalam,Spesialis,50000,False,False,False,False,False,False,False,2026-07-29
+Kb9399d2c67,P0400423430,2026-07-29 11:37:36,2026-07-29 23:34:10,IGD,P,52,40-59,Dokter 59,Dokter 05,Dokter Umum/IGD (tanpa gelar Sp.),Dokter Umum/IGD,50000,False,False,False,False,False,False,False,2026-07-29
+K5a4b28367b,P4bf71427b3,2026-07-30 09:02:55,2026-07-30 16:47:52,IGD,P,66,60+,Dokter 04,Dokter 43,Bedah Umum,Spesialis,50000,False,False,False,False,False,False,False,2026-07-30
+K3ea62e978a,P164db67e81,2026-07-31 16:32:12,2026-07-31 22:56:43,IGD,P,59,40-59,Dokter 04,Dokter 15,Penyakit Dalam,Spesialis,50000,False,False,False,False,False,False,False,2026-07-31
+K3ea62e978a,P164db67e81,2026-07-31 16:32:12,2026-07-31 22:56:43,IGD,P,59,40-59,Dokter 04,Dokter 46,Paru,Spesialis,50000,False,False,False,False,False,False,False,2026-07-31
+K3c88e86bb6,P1c83a2fdc1,2026-07-09 20:12:57,2026-07-09 22:46:33,IGD Ponek,P,17,0-17,Dokter 02,Dokter 56,Obstetri & Ginekologi,Spesialis,50000,False,False,False,False,False,False,False,2026-07-09
+Kbb038304f3,P5c5335feda,2026-07-13 13:50:28,2026-07-13 17:07:50,IGD Ponek,P,27,18-39,Dokter 11,Dokter 58,Obstetri & Ginekologi,Spesialis,50000,False,False,False,False,False,False,False,2026-07-13
+Kbb038304f3,P5c5335feda,2026-07-13 13:50:28,2026-07-13 17:07:50,IGD Ponek,P,27,18-39,Dokter 11,Dokter 11,Dokter Umum/IGD (tanpa gelar Sp.),Dokter Umum/IGD,50000,False,False,False,False,True,False,False,2026-07-13
+Kbb038304f3,P5c5335feda,2026-07-13 13:50:28,2026-07-13 17:07:50,IGD Ponek,P,27,18-39,Dokter 11,Dokter 11,Dokter Umum/IGD (tanpa gelar Sp.),Dokter Umum/IGD,50000,False,False,False,False,True,False,True,2026-07-13
+Kbb038304f3,P5c5335feda,2026-07-13 13:50:28,2026-07-13 17:07:50,IGD Ponek,P,27,18-39,Dokter 11,Dokter 28,Anestesi,Spesialis,50000,False,False,False,False,False,False,False,2026-07-13
+Kbb038304f3,P5c5335feda,2026-07-13 13:50:28,2026-07-13 17:07:50,IGD Ponek,P,27,18-39,Dokter 11,Dokter 27,Urologi,Spesialis,50000,False,False,False,False,False,False,False,2026-07-13
+Kbb038304f3,P5c5335feda,2026-07-13 13:50:28,2026-07-13 17:07:50,IGD Ponek,P,27,18-39,Dokter 11,Dokter 62,Anak,Spesialis,50000,False,False,False,False,False,False,False,2026-07-13
+Kbb038304f3,P5c5335feda,2026-07-13 13:50:28,2026-07-13 17:07:50,IGD Ponek,P,27,18-39,Dokter 11,Dokter 16,Penyakit Dalam,Spesialis,50000,False,False,False,False,False,False,False,2026-07-13
+K9ef5643323,Pf82527305e,2026-07-24 14:23:38,2026-07-24 16:21:01,IGD Ponek,P,41,40-59,Dokter 04,Dokter 54,Obstetri & Ginekologi,Spesialis,50000,False,False,False,False,False,False,False,2026-07-24
