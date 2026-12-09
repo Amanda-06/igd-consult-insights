@@ -130,13 +130,14 @@ border-radius:.8rem;padding:1rem;display:flex;flex-direction:column;gap:.4rem}
     for label, angka, arti in kartu) + "</div>")
 
 st.divider()
-st.header("Kapan pasien datang ke IGD?")
-puncak = kunj.jam_masuk.value_counts()
-jam = ", ".join(f"{int(h):02d}.00" for h in sorted(puncak[puncak == puncak.max()].index))
-st.write(f"Jam masuk tersibuk pada periode ini adalah {jam} ({puncak.max()} kunjungan pada masing-masing jam puncak).")
-grafik(charts.tren_harian(kunj), "hari", "Kunjungan per tanggal", "Garis menunjukkan rata-rata bergerak 7 hari.")
-grafik(charts.heatmap_hari_jam(kunj), "jam", "Pola kedatangan menurut hari dan jam",
-       "Warna lebih gelap berarti lebih banyak kunjungan.")
+st.header("Spesialis yang paling sering dihubungi")
+spesialis(sp)
+
+st.divider()
+st.header("Berapa konsultasi spesialis dalam satu kunjungan?")
+st.write(f"{int(kunj.n_konsultasi.ge(3).sum())} dari {len(kunj)} kunjungan memiliki tiga catatan konsultasi spesialis atau lebih.")
+grafik(charts.distribusi_konsultasi(kunj), "jumlah", "Konsultasi spesialis dalam satu kunjungan",
+       "Angka nol berarti tidak ada spesialis yang teridentifikasi.")
 
 st.divider()
 st.header("Siapa pasiennya?")
@@ -172,12 +173,13 @@ else:
         st.caption(f"Selisih rata-rata pada data terpilih sebesar {idn(selisih, 2)} konsultasi per kunjungan.")
 
 st.divider()
-st.header("Berapa kali spesialis dihubungi?")
-st.write(f"{int(kunj.n_konsultasi.ge(3).sum())} dari {len(kunj)} kunjungan memiliki tiga catatan konsultasi spesialis atau lebih.")
-grafik(charts.distribusi_konsultasi(kunj), "jumlah", "Konsultasi spesialis dalam satu kunjungan",
-       "Angka nol berarti tidak ada spesialis yang teridentifikasi.")
-st.subheader("Spesialis yang paling sering dihubungi")
-spesialis(sp)
+st.header("Kapan pasien datang ke IGD?")
+puncak = kunj.jam_masuk.value_counts()
+jam = ", ".join(f"{int(h):02d}.00" for h in sorted(puncak[puncak == puncak.max()].index))
+st.write(f"Jam masuk tersibuk pada periode ini adalah {jam} ({puncak.max()} kunjungan pada masing-masing jam puncak).")
+grafik(charts.tren_harian(kunj), "hari", "Kunjungan per tanggal", "Garis menunjukkan rata-rata bergerak 7 hari.")
+grafik(charts.heatmap_hari_jam(kunj), "jam", "Pola kedatangan menurut hari dan jam",
+       "Warna lebih gelap berarti lebih banyak kunjungan.")
 
 st.divider()
 st.header("Berapa lama pasien berada di IGD?")
