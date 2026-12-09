@@ -12,7 +12,6 @@ from src.narasi import durasi, idn, jenis_kelamin
 st.set_page_config(page_title="Konsultasi IGD", layout="wide")
 
 
-@st.cache_data
 def muat():
     try:
         return (*etl.load_processed(), False)
