@@ -192,29 +192,5 @@ grafik(charts.lama_tinggal(kunj), "lama", "Lama kunjungan menurut layanan",
 grafik(charts.lama_per_waktu(kunj), "waktu", "Lama kunjungan menurut jam kedatangan",
        "Kelompok dengan kurang dari 5 kunjungan dikosongkan.")
 
-st.divider()
-st.header("Bagaimana data ini dihitung?")
-with st.expander("Lihat perhitungan untuk filter aktif"):
-    spes_asli = data.peran_konsultan.eq("Spesialis")
-    st.write(f"Dari {len(data)} catatan tindakan, {int(spes_asli.sum())} mencantumkan spesialis. "
-             f"Setelah {int(spes_asli.sum()) - len(sp)} pengulangan disisihkan, tersisa {len(sp)} catatan "
-             f"pada {sp.kunjungan_id.nunique()} kunjungan. Dokter yang sama pada kunjungan dan tanggal "
-             "yang sama dihitung sekali. Jumlah telepon sebenarnya tidak tercatat.")
-    st.write(f"Di seluruh catatan terpilih terdapat {int(data.flag_duplikat_konsultasi.sum())} pengulangan, "
-             f"{int(data.flag_konsultan_sama_reg.sum())} catatan dengan konsultan sama dengan dokter pendaftar, "
-             f"dan {int(data.flag_konsultan_kosong.sum())} tanpa nama konsultan. Kategori bisa beririsan.")
-    st.write(f"{len(kunj) - len(lama)} kunjungan dengan waktu keluar kosong atau durasi negatif "
-             "disisihkan dari perhitungan lama kunjungan. Nomor SEP kosong tetap diperbolehkan "
-             "karena pengelompokan menggunakan nomor kunjungan.")
-    st.write("Kartu harian memakai tindakan pada kunjungan terpilih dengan tanggal tindakan dalam periode filter "
-             "dan dalam rentang masuk–keluar yang valid. Penyebutnya seluruh hari kalender dalam periode. "
-             "Peta jam memakai waktu kedatangan.")
-with st.expander("Tindak lanjut"):
-    st.write("Tinjau kunjungan yang melebihi 24 jam per layanan. Untuk memeriksa panggilan berulang, "
-             "cocokkan waktu telepon dan identitas konsultan dengan catatan rumah sakit.")
-with st.expander("Grafik pendukung · sesuai filter"):
-    grafik(charts.sebaran_lama_tinggal(kunj), "sebaran", "Sebaran lama kunjungan")
-    grafik(charts.dokter_registrasi(kunj), "dokter", "Dokter pendaftar")
-
 st.caption("Amanda Arva Safaraya (2210817220022) · Visualisasi Data · Data dianonimkan")
 
