@@ -2,7 +2,7 @@
 
 **Pola konsultasi telepon ke dokter spesialis di IGD RSUD dr. Doris Sylvanus**
 
-[Buka dashboard interaktif](https://igd-consult-insights.streamlit.app/) · [Lihat dashboard lengkap](docs/visuals/dashboard.png) · [Lihat poster A3](docs/visuals/poster-a3.png)
+[Buka dashboard interaktif](https://igd-consult-insights.streamlit.app/) · [Lihat dashboard lengkap](docs/visuals/dashboard.png) · [Lihat poster A3](docs/visuals/Poster A3 Pola Kunjungan Pasiendi  IGD.png)
 
 ## 1. Masalah
 
