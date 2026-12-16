@@ -84,7 +84,7 @@ Data satu bulan ini belum menjelaskan penyebab lamanya kunjungan. Laporan tidak 
 | [data/sample](data/sample) | Sampel 40 kunjungan beserta 86 catatan tindakan terkait |
 | [src/etl.py](src/etl.py) dan [src/privacy.py](src/privacy.py) | Pembersihan, pseudonimisasi, agregasi kunjungan, dan pemilihan konsultasi spesialis |
 | [src/charts.py](src/charts.py), [src/kpi.py](src/kpi.py), [src/filters.py](src/filters.py) | Grafik, perhitungan indikator, dan filter |
-| [docs/visuals](docs/visuals) | Tangkapan layar dan poster |
+| [docs/visuals](docs/visuals) | Gambar Dashboard dan poster |
 
 ## Menjalankan dashboard di komputer
 
