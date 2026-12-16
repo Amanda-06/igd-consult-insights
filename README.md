@@ -2,8 +2,6 @@
 
 **Pola konsultasi telepon ke dokter spesialis di IGD RSUD dr. Doris Sylvanus**
 
-Amanda Arva Safaraya · UAS Visualisasi Data · Juli 2026
-
 [Buka dashboard interaktif](https://igd-consult-insights.streamlit.app/) · [Lihat dashboard lengkap](docs/visuals/dashboard.png) · [Lihat poster A3](docs/visuals/poster-a3.png)
 
 ## 1. Masalah
